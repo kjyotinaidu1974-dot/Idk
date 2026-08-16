@@ -8,12 +8,10 @@ import { nitro } from "nitro/vite";
 export default defineConfig({
   plugins: [
     tsConfigPaths(),
-    tailwindcss(),
-    tanstackStart({
-      customViteReactPlugin: true,
-    }),
-    nitro({ preset: "vercel" }),
+    tanstackStart(),
     react(),
+    tailwindcss(),
+    nitro({ preset: "vercel" }),
   ],
   server: {
     port: 3000,
